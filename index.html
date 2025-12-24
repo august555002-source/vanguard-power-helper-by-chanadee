@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanguard OverDress Helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Vanguard Power Helper</h1>
+
+<div class="field">
+
+    <!-- Rear Left -->
+    <div class="zone">
+        <h2>Rear (Left)</h2>
+        <input type="number" id="base-left" placeholder="Base Power">
+        <div class="power" id="power-left">0</div>
+
+        <div class="row">
+            <button onclick="addPower('left',2000)">+2k</button>
+            <button onclick="addPower('left',5000)">+5k</button>
+            <button onclick="addPower('left',10000)">+10k</button>
+            <button onclick="addPower('left',20000)">+20k</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addCrit('left')">+Crit</button>
+        </div>
+        <div class="info" id="crit-left">Crit: 1</div>
+    </div>
+
+    <!-- Vanguard -->
+    <div class="zone vanguard">
+        <h2>Vanguard</h2>
+        <input type="number" id="base-center" placeholder="Base Power">
+        <div class="power" id="power-center">0</div>
+
+        <div class="row">
+            <button onclick="addPower('center',2000)">+2k</button>
+            <button onclick="addPower('center',5000)">+5k</button>
+            <button onclick="addPower('center',10000)">+10k</button>
+            <button onclick="addPower('center',20000)">+20k</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addCrit('center')">+Crit</button>
+            <button onclick="addDrive(1)">+Drive</button>
+            <button onclick="addDrive(-1)">-Drive</button>
+        </div>
+
+        <div class="info" id="crit-center">Crit: 1</div>
+        <div class="info" id="drive">Drive: 1</div>
+    </div>
+
+    <!-- Rear Right -->
+    <div class="zone">
+        <h2>Rear (Right)</h2>
+        <input type="number" id="base-right" placeholder="Base Power">
+        <div class="power" id="power-right">0</div>
+
+        <div class="row">
+            <button onclick="addPower('right',2000)">+2k</button>
+            <button onclick="addPower('right',5000)">+5k</button>
+            <button onclick="addPower('right',10000)">+10k</button>
+            <button onclick="addPower('right',20000)">+20k</button>
+        </div>
+
+        <div class="row">
+            <button onclick="addCrit('right')">+Crit</button>
+        </div>
+        <div class="info" id="crit-right">Crit: 1</div>
+    </div>
+
+</div>
+
+<!-- Global -->
+<div class="global">
+    <button id="persona" onclick="personaRide()">Persona Ride</button>
+    <button onclick="frontTrigger()">Front Trigger</button>
+    <button class="reset" onclick="resetAll()">Reset All</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

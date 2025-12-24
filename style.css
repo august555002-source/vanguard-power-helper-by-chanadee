@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    background: #0e0e12;
+    color: white;
+    font-family: system-ui, sans-serif;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.field {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+@media (min-width: 768px) {
+    .field {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+.zone {
+    background: #1b1b22;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+}
+
+.vanguard {
+    border: 2px solid #4cffc1;
+}
+
+input {
+    width: 100%;
+    padding: 6px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+}
+
+.power {
+    font-size: 28px;
+    margin: 8px 0;
+    color: #4cffc1;
+}
+
+.row {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin: 6px 0;
+}
+
+button {
+    flex: 1;
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: none;
+    background: #2a2a33;
+    color: white;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.info {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.global {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+#persona.active {
+    background: gold;
+    color: black;
+}
+
+.reset {
+    background: #ff3b3b;
+}
